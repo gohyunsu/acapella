@@ -26,6 +26,8 @@ test("English titles and Korean song names find the same stored scores", () => {
     ["덤디덤디", "DUMDi DUMDi"],
     ["봄날", "Spring Day"],
     ["신호등", "Traffic Light"],
+    ["무드 인디고", "Mood Indigo"],
+    ["치즈", "Mood Indigo"],
     ["TRAFFIC LIGHT", "Traffic Light"],
     ["springday", "Spring Day"],
   ];

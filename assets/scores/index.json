@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T05:21:05.703Z",
+  "generatedAt": "2026-12-02T15:40:50.570Z",
   "scores": [
     {
       "name": "A Sky Full of Stars",
@@ -77,6 +77,13 @@
       "path": "assets/scores/love-yourself.mscz",
       "format": "mscz",
       "size": 35651
+    },
+    {
+      "name": "Mood Indigo",
+      "fileName": "mood-indigo.mscz",
+      "path": "assets/scores/mood-indigo.mscz",
+      "format": "mscz",
+      "size": 70937
     },
     {
       "name": "Payphone",

@@ -10,6 +10,7 @@ const PUBLIC_TITLES = new Map([
   ["heal-the-world", "Heal The World"],
   ["java-jive", "Java Jive"],
   ["love-yourself", "Love Yourself"],
+  ["mood-indigo", "Mood Indigo"],
   ["payphone", "Payphone"],
   ["spring-day", "Spring Day"],
   ["the-girl-from-ipanema", "The Girl From Ipanema"],
@@ -24,6 +25,7 @@ const KOREAN_SEARCH_TERMS = new Map([
   ["disney-medley", ["디즈니 메들리"]],
   ["dream", ["드림"]],
   ["dumdi-dumdi", ["덤디덤디"]],
+  ["mood-indigo", ["무드 인디고", "치즈", "Cheeze"]],
   ["spring-day", ["봄날"]],
   ["traffic-light", ["신호등"]],
 ]);

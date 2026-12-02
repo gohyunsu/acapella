@@ -52,3 +52,11 @@ test("Love Yourself's five abbreviated parts receive distinct voice labels", () 
     ["Soprano", "Alto", "Tenor", "Baritone", "Bass"],
   );
 });
+
+test("Mood Indigo keeps its saxophone distinct from the soprano voice", () => {
+  assert.deepEqual(
+    normalizeScoreParts(parts(["Soprano", "소프라노 색소폰"]), "mood-indigo.mscz")
+      .map((part) => part.name),
+    ["Soprano", "Soprano Saxophone"],
+  );
+});

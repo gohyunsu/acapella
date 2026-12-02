@@ -20,9 +20,9 @@ import {
   decibelsToGain,
   MuseScorePlayer,
 } from "./score-player.js?v=playback-2";
-import { scoreDisplayTitle, scoreMatchesSearch } from "./score-titles.js?v=search-1";
+import { scoreDisplayTitle, scoreMatchesSearch } from "./score-titles.js?v=search-2";
 import { preferredNotationPart } from "./score-preferences.js";
-import { normalizeScoreParts } from "./score-part-names.js";
+import { normalizeScoreParts } from "./score-part-names.js?v=mood-indigo-1";
 
 const PART_VOLUME_MIN_DB = -15;
 const PART_VOLUME_MAX_DB = 10;

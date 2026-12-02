@@ -16,6 +16,7 @@ function normalizedName(part) {
 
   const original = String(part.name ?? "").trim();
   const cleaned = original.replace(/[_,.]+/g, " ").replace(/\s+/g, " ").trim();
+  if (cleaned === "소프라노 색소폰") return "Soprano Saxophone";
   const voice = cleaned.match(
     /(?:^|\s)(soprano|alto|tenor|baritone|bass|소프라노|알토|테너|바리톤|베이스)\s*(\d+)?$/i,
   );
